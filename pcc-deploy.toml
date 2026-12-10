@@ -1,0 +1,5 @@
+agent_name = "pipecat-rag-bot"
+secret_set = "pipecat-rag-secrets"
+
+[scaling]
+min_agents = 0

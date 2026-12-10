@@ -1,0 +1,19 @@
+[project]
+name = "pipecat"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "chromadb>=1.5.9",
+    "fastembed>=0.9.1",
+    "llama-index-core>=0.14.26",
+    "llama-index-embeddings-fastembed>=0.8.0",
+    "llama-index-embeddings-google-genai>=0.7.0",
+    "llama-index-llms-groq>=0.7.0",
+    "llama-index-vector-stores-chroma>=0.7.0",
+    "pipecat-ai-tail>=1.0.0",
+    "pipecat-ai[assemblyai,cartesia,daily,deepgram,elevenlabs,groq,rime,runner,silero,webrtc]>=1.18.0",
+    "pipecatcloud>=1.7.0",
+    "python-dotenv>=1.2.4",
+]
