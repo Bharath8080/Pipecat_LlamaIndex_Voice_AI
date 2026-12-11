@@ -2,5 +2,8 @@
 __pycache__/
 .env
 .git/
+.vscode/
+chroma_db/
+faiss_db/
 qdrant_db/
 *.pyc

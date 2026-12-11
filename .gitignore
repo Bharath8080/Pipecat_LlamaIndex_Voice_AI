@@ -10,6 +10,9 @@ wheels/
 .venv
 
 chroma_db/
+faiss_db/
+qdrant_db/
+.vscode/
 test.py
 z.py
 zz.py
