@@ -2,6 +2,15 @@
 
 A real-time RAG voice support bot for **NovaCart** built with **Pipecat**, **LlamaIndex**, **ChromaDB**, **FastEmbed**, **AssemblyAI STT**, **Groq LLM**, and **Cartesia TTS**.
 
+## Performance (Pipecat Cloud + Daily) ⚡
+
+| Metric | Avg Latency |
+| :--- | :--- |
+| **LLM TTFB** (Groq) | `0.10s` |
+| **TTS TTFB** (Cartesia) | `0.096s` |
+| **STT TTFB** (AssemblyAI) | `0.509s` |
+| **RAG Lookup** (`search_docs`) | `< 1s` |
+
 ## Project Structure
 
 - `bot.py` — Voice pipeline (`run_bot`) and runner entrypoint (`bot`, `main`)

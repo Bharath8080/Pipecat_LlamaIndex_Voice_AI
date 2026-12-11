@@ -16,6 +16,11 @@ def create_stt():
             model=STT_MODEL,
             min_turn_silence=100,
             max_turn_silence=550,
+            keyterms_prompt=[
+                "NovaCart", "DOA", "Dead on Arrival", "Tier 2", "Tier 3",
+                "NovaWash", "NovaPhone", "NovaView", "NovaCare", "NovaCoins",
+                "UPI", "BNPL", "EMI", "COD", "RTO", "GSTIN",
+            ],
         ),
     )
     # return DeepgramSTTService(
