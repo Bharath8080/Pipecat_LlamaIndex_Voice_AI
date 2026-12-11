@@ -18,6 +18,6 @@ vector_store = ChromaVectorStore(chroma_collection=chroma_collection)
 index = VectorStoreIndex.from_vector_store(vector_store=vector_store)
 query_engine = index.as_query_engine()
 
-response = query_engine.query("What fasting blood glucose level is considered normal?")
+response = query_engine.query("What is the return window for mobile phones and laptops?")
 print(response)
 

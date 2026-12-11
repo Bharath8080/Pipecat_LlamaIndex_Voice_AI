@@ -1,0 +1,88 @@
+NOVACART SHIPPING AND DELIVERY POLICY
+Document ID: NC-POL-SHP-005
+Version: 3.1
+Effective date: 1 January 2026
+Last updated: 20 November 2026
+Applies to: All orders delivered within India
+Owner: Logistics Team
+
+=====================================================================
+SECTION 4.1 — DELIVERY TIMELINES
+[NovaCart | Policy: Shipping | Topic: Delivery time]
+=====================================================================
+Estimated delivery time after the order is confirmed:
+- Metro cities (Delhi NCR, Mumbai, Bengaluru, Hyderabad, Chennai, Kolkata, Pune): 1 to 3 business days for items in stock at the local warehouse
+- Tier 2 cities (for example Visakhapatnam, Jaipur, Lucknow, Coimbatore, Indore): 3 to 5 business days
+- Tier 3 towns and rural areas (for example Srikakulam, Vizianagaram, Rajam): 5 to 8 business days
+- Remote areas, hill regions and the North East: 8 to 12 business days
+- Large items (TV above 55 inch, refrigerators, ACs): add 1 to 2 business days for scheduled delivery
+
+NovaCart Plus members get Express Delivery: same-day delivery for orders placed before 12:00 noon (metro cities only, selected pin codes), and next-day delivery for orders placed before 11:59 PM.
+
+Delivery hours: 9:00 AM to 8:00 PM, Monday to Saturday. Sunday deliveries are available in metro cities from 10:00 AM to 6:00 PM.
+
+=====================================================================
+SECTION 4.2 — SHIPPING CHARGES
+[NovaCart | Policy: Shipping | Topic: Delivery fees]
+=====================================================================
+- Orders of Rs 499 and above: free standard delivery
+- Orders below Rs 499: delivery fee Rs 40
+- Express Delivery for non-Plus customers: Rs 99
+- Large appliances: free delivery and free installation
+- NovaCart Plus members (Rs 499 per year): free delivery on all orders, with no minimum order value
+- Cash on Delivery (COD) handling fee: Rs 30 per order. COD is available for orders up to Rs 50,000 and not available for gift cards or some high-value products.
+
+=====================================================================
+SECTION 4.3 — ORDER TRACKING AND DELIVERY ATTEMPTS
+[NovaCart | Policy: Shipping | Topic: Tracking]
+=====================================================================
+1. Order statuses: Order Placed, Confirmed, Packed, Shipped, Out for Delivery, Delivered.
+2. Customers receive SMS and app notifications at each stage. A 4-digit delivery OTP is sent on the day of delivery for orders above Rs 2,000 and for all electronics. The OTP should be given only to the delivery agent after the package is handed over.
+3. The courier makes up to 3 delivery attempts on 3 separate days. After the 3rd failed attempt, the shipment returns to the warehouse (RTO).
+4. The customer can reschedule the delivery once, to a date up to 5 days later, from the tracking page.
+
+=====================================================================
+SECTION 4.4 — DAMAGED OR TAMPERED PACKAGE AT DELIVERY
+[NovaCart | Policy: Shipping | Topic: Transit damage]
+=====================================================================
+1. Check the package before accepting. If the outer box is torn, wet or tampered with, the customer can refuse delivery and select "Package damaged" in the delivery agent's app or call support.
+2. If the damage is found after opening, the customer should report it within 48 hours with photos of the outer box, the shipping label and the damaged product. An unboxing video is useful.
+3. After verification, NovaCart offers free replacement or full refund, including delivery fees. For items above Rs 10,000, a pickup is arranged within 2 business days.
+
+=====================================================================
+SECTION 4.5 — DELAYED DELIVERY AND COMPENSATION
+[NovaCart | Policy: Shipping | Topic: Delays]
+=====================================================================
+1. If an order is delayed beyond the promised date, the customer can see the revised date on the tracking page.
+2. For orders delayed more than 3 days beyond the latest promised date, NovaCart Plus members receive Rs 50 NovaCart Wallet credit automatically.
+3. For orders delayed more than 7 days, all customers can cancel for a full refund (see Refund Policy Section 2.6).
+4. During festive sale periods (6 October to 12 October 2026 and 20 December to 31 December 2026), delivery may take 2 to 4 extra days. This is shown at checkout.
+5. Weather alerts (cyclone, heavy rain, floods) can pause deliveries in affected districts. Customers are informed by SMS.
+
+=====================================================================
+SECTION 4.6 — DELIVERY TO ANOTHER ADDRESS AND ADDRESS CHANGES
+[NovaCart | Policy: Shipping | Topic: Address change]
+=====================================================================
+1. Address can be changed free of charge before the order status becomes "Packed". After that it cannot be changed and the order may be returned (RTO).
+2. Wrong pin code: the system will not allow a delivery to a non-serviceable pin code. Check the pin code at checkout.
+3. Gifts: customers can enter a different recipient name and phone number. The OTP will be sent to the recipient's phone.
+4. Delivery to office addresses is possible from 9:00 AM to 6:00 PM on working days.
+
+=====================================================================
+SECTION 4.7 — FREQUENTLY ASKED QUESTIONS ON SHIPPING
+[NovaCart | Policy: Shipping | Topic: FAQ]
+=====================================================================
+Q: How many days will it take to deliver to a small town like Srikakulam?
+A: Usually 5 to 8 business days. NovaCart Plus express delivery is not available there for same-day orders.
+
+Q: The delivery agent asks for the OTP before handing the package. Is that normal?
+A: No. The OTP must be shared only after receiving the package in your hands. For COD orders, pay the amount first.
+
+Q: How many times will the courier try to deliver?
+A: Three attempts on three different days.
+
+Q: I want to change my address after the order was packed. Can I?
+A: No. Only before packing. You can refuse delivery and cancel for a refund.
+
+Q: What is the COD handling fee?
+A: Rs 30 per order. COD limit is Rs 50,000.

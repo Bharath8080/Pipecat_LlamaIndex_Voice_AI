@@ -1,0 +1,177 @@
+NOVACART REFUND AND CANCELLATION POLICY
+Document ID: NC-POL-REF-003
+Version: 3.8
+Effective date: 1 January 2026
+Last updated: 15 November 2026
+Applies to: All prepaid, COD and EMI orders in India
+Owner: Payments & Customer Experience Team
+
+=====================================================================
+SECTION 2.1 — WHEN IS A REFUND CREATED
+[NovaCart | Policy: Refunds | Topic: Refund triggers]
+=====================================================================
+A refund is created in these situations:
+1. Order cancelled before shipping (see Section 2.7).
+2. Return picked up and QC Passed (see Return Policy NC-POL-RET-004, Section 1.8).
+3. Order not delivered: courier marks the shipment lost, or the shipment is returned to NovaCart (RTO).
+4. Item out of stock after payment, or order cancelled by the seller.
+5. Replacement was requested but stock is not available and the customer chooses a refund.
+6. Payment was debited but the order was not created (failed transaction, see Section 2.9).
+
+The refund amount is the actual amount paid for the item, which includes taxes and the delivery fee (delivery fee is refunded only for cancellations before shipping, undelivered orders, and defective, damaged or wrong item returns).
+
+=====================================================================
+SECTION 2.2 — REFUND TIMELINES BY PAYMENT METHOD
+[NovaCart | Policy: Refunds | Topic: Refund timelines]
+=====================================================================
+Timelines start from the moment the refund is INITIATED by NovaCart (after QC pass or cancellation), not from the date of the return request.
+
+Payment method: NovaCart Wallet / NovaCart Pay Balance
+- Refund time: instant, within 1 hour of initiation
+- Note: Refund to wallet can be requested at any time as an instant option at the time of return.
+
+Payment method: NovaCart Gift Card
+- Refund time: instant to the gift card balance. Gift card expiry stays the same as the original expiry date.
+
+Payment method: UPI (Google Pay, PhonePe, Paytm, BHIM)
+- Refund time: 3 to 5 business days to the same UPI ID
+
+Payment method: Credit card and debit card
+- Refund time: 5 to 7 business days. Some banks take up to 10 business days to show the credit on the statement.
+
+Payment method: Net banking
+- Refund time: 5 to 7 business days to the same bank account
+
+Payment method: Cash on Delivery (COD)
+- Refund options: (a) NovaCart Wallet instantly, or (b) bank transfer by NEFT or IMPS within 3 to 5 business days after the customer submits bank details (account number, IFSC, name). Bank details can be submitted in the app under Refund Details. Refund link is valid for 15 days. If bank details are not shared in 15 days, the amount is moved to the NovaCart Wallet automatically.
+
+Payment method: Card EMI (no-cost EMI and standard EMI)
+- Refund time: 7 to 10 business days. The bank cancels the EMI and reverses the instalments already billed. Interest or processing fee charged by the bank may take up to 2 billing cycles to be reversed. NovaCart refunds the "convenience fee" if any was charged.
+
+Payment method: Buy Now Pay Later (BNPL: LazyPay, Simpl, NovaPay Later)
+- Refund time: 3 to 5 business days, adjusted against the outstanding amount of the BNPL provider.
+
+Payment method: International cards
+- Refund time: 7 to 14 business days. Currency conversion differences are decided by the card issuer.
+
+=====================================================================
+SECTION 2.3 — REFUND STATUS MEANINGS
+[NovaCart | Policy: Refunds | Topic: Refund status]
+=====================================================================
+The "Refund Details" screen in My Orders shows one of these statuses:
+- Return Requested: request raised, waiting for pickup.
+- Pickup Completed: courier has collected the item.
+- Received at Warehouse: item has reached the returns facility, QC due within 48 hours.
+- QC Passed / Refund Initiated: refund sent to the payment gateway. A refund reference number (ARN or RRN) is shown within 24 hours.
+- Refund Processed: the bank has accepted the refund, amount will reflect within the timelines in Section 2.2.
+- Refund Completed: amount credited.
+- Refund Failed: bank account closed, wrong details or card blocked. The customer is asked to provide alternate details, or the amount is credited to the wallet after 7 days.
+
+Support agents can share the ARN (Acquirer Reference Number) after the refund is initiated. The bank can use the ARN to trace the money.
+
+=====================================================================
+SECTION 2.4 — END TO END TIMELINE EXAMPLE
+[NovaCart | Policy: Refunds | Topic: Total refund time example]
+=====================================================================
+Example for a UPI-paid order of a mobile phone:
+- Day 0 (Monday): Customer raises return request for a defective phone.
+- Day 2 (Wednesday): Pickup completed.
+- Day 4 (Friday): Item received at warehouse.
+- Day 5 (Saturday): QC passed, refund initiated, ARN generated within 24 hours.
+- Day 6 to Day 10: Refund credited to the UPI account within 3 to 5 business days (Sunday and bank holidays not counted).
+Total: about 8 to 14 calendar days from the return request to the refund in the account.
+
+Example for a COD order: add up to 3 to 5 business days after the customer submits bank details. If the customer chooses wallet refund, money appears within 1 hour after QC pass.
+
+Business days are Monday to Saturday, excluding national holidays and bank holidays. The second and fourth Saturdays of the month are bank holidays in India, so refund processing may be delayed.
+
+=====================================================================
+SECTION 2.5 — PARTIAL REFUNDS AND DEDUCTIONS
+[NovaCart | Policy: Refunds | Topic: Deductions]
+=====================================================================
+A partial refund is issued when:
+1. QC finds a missing accessory (charger, cable, remote, manual). Deduction is the accessory's replacement value shown in the product listing (for example, Rs 799 for a NovaPhone 67W charger, Rs 349 for a TV remote).
+2. QC finds minor cosmetic damage not caused in transit (scratches, dents). Deduction is 10% to 25% of the item price depending on severity, up to a maximum of 25% unless the item is not resaleable.
+3. A free gift or bundled item is missing. The MRP of the gift is deducted.
+4. Pickup fee for change of mind returns (see Return Policy Section 1.7).
+5. Restocking fee of 10% on opened small appliances returned for change of mind.
+
+Partial refunds are always shown with photos and a breakdown. The customer has 3 days to appeal.
+
+Items returned damaged because of customer misuse, liquid damage or tampering are not refunded.
+
+=====================================================================
+SECTION 2.6 — REFUND FOR UNDELIVERED, LOST AND RTO ORDERS
+[NovaCart | Policy: Refunds | Topic: Undelivered orders]
+=====================================================================
+1. If an order is not delivered by 7 days after the latest promised delivery date, the customer can request cancellation and a full refund.
+2. If the courier marks the shipment as lost, NovaCart initiates a full refund automatically within 48 hours of the loss confirmation.
+3. If delivery fails 3 times (customer not available or wrong address), the shipment returns to the warehouse (RTO). The refund is initiated within 2 business days after the RTO item is received and is subject to the delivery timeline in Section 2.2. For COD orders, no refund is needed because no payment was collected.
+4. If the tracking page says "Delivered" but the customer did not receive the product, the customer must report within 48 hours. NovaCart will investigate for up to 5 business days (courier proof of delivery, GPS location, OTP logs). If the investigation confirms non-delivery, a full refund or replacement is provided.
+
+=====================================================================
+SECTION 2.7 — ORDER CANCELLATION RULES
+[NovaCart | Policy: Refunds | Topic: Cancellation]
+=====================================================================
+1. Before shipping: Customers can cancel at any time before the order status changes to "Shipped". Free of charge. Refund as per Section 2.2.
+2. After shipping but before delivery: the customer can reject the delivery or request cancellation. The order is returned to the warehouse and the refund is initiated within 2 business days of receiving it. No cancellation fee, but rejecting a COD order more than twice in 90 days can lead to COD being disabled for the account.
+3. Pre-order and made-to-order items (custom furniture, personalised products): cancellation is allowed only within 24 hours of placing the order.
+4. Cancellation window for phone launches and flash sales: orders can be cancelled until 6 hours before the dispatch cut-off time shown on the order page.
+5. Seller cancellation: if NovaCart or the seller cancels the order, a full refund is made within 24 hours to the wallet or within the standard timelines to the original method.
+6. Grocery orders cannot be cancelled after the packing stage (usually 45 minutes after order placement).
+
+=====================================================================
+SECTION 2.8 — REFUND TO WALLET VERSUS ORIGINAL PAYMENT METHOD
+[NovaCart | Policy: Refunds | Topic: Refund destination]
+=====================================================================
+Customers can pick the refund destination at the time of the return request:
+1. Original payment method (default). Takes 3 to 10 business days depending on the method.
+2. NovaCart Wallet (instant). Customers who choose wallet refund receive an extra 1% cashback up to Rs 100 on orders above Rs 1,000, credited within 24 hours. Wallet balance never expires but can be used only on NovaCart. Wallet money cannot be transferred back to a bank account except under the regulations for closing the account.
+3. The option cannot be changed once refund is initiated.
+
+Refund cannot be paid in cash in any case.
+
+=====================================================================
+SECTION 2.9 — FAILED TRANSACTIONS AND DOUBLE CHARGES
+[NovaCart | Policy: Refunds | Topic: Payment failures]
+=====================================================================
+1. If money is deducted but the order is not confirmed, the amount is auto-reversed within 24 to 72 hours in most cases. UPI auto-reversals are usually done in 1 to 2 business days.
+2. If the amount is not reversed in 5 business days, the customer should contact support with the transaction ID, date, amount and the bank statement screenshot. NovaCart will reconcile with the payment gateway and refund within 3 business days of confirmation.
+3. For duplicate payments on the same order, the extra payment is refunded in 5 to 7 business days.
+4. NovaCart will never ask for the card number, CVV, PIN or OTP over call or chat. Customers should not share these details.
+
+=====================================================================
+SECTION 2.10 — DELAYED REFUND ESCALATION
+[NovaCart | Policy: Refunds | Topic: Escalation]
+=====================================================================
+If the refund has not arrived after the timeline has passed:
+- Step 1: Check the status in My Orders > Refund Details and note the ARN or RRN.
+- Step 2: Contact your bank with the ARN. Banks often need 2 to 3 days to post the credit.
+- Step 3: If still missing, contact NovaCart support. Level 1 agents can raise a "Refund Trace" request, which is answered in 3 business days.
+- Step 4: If unresolved after 15 days from initiation, escalate to Level 2. Compensation of Rs 100 NovaCart Wallet credit is given when the refund is delayed by more than 10 business days beyond the stated timeline due to NovaCart's fault.
+- Step 5: Customers can also write to the Grievance Officer at grievance@novacart.example. A response is given within 48 hours and resolution within 30 days as required under the Consumer Protection (E-Commerce) Rules, 2020.
+
+=====================================================================
+SECTION 2.11 — FREQUENTLY ASKED QUESTIONS ON REFUNDS
+[NovaCart | Policy: Refunds | Topic: FAQ]
+=====================================================================
+Q: How long will my refund take if I paid with a credit card?
+A: 5 to 7 business days after the refund is initiated. Some banks take up to 10 business days.
+
+Q: I paid by COD. How do I get my refund?
+A: Choose wallet (instant) or give bank details in the app. Bank transfer reaches in 3 to 5 business days. The link is valid for 15 days.
+
+Q: Is my delivery fee refundable?
+A: Yes when the order is cancelled before shipping, not delivered, or when the item is defective, damaged or wrong. No for change of mind returns.
+
+Q: My return was picked up 6 days ago but no refund yet. Why?
+A: The item must reach the warehouse (2 to 5 business days) and pass QC (within 48 hours). The refund is initiated only after QC. Check the status in Refund Details.
+
+Q: Can I get an instant refund?
+A: Yes, choose NovaCart Wallet. It is credited within 1 hour of QC pass and gives 1% extra cashback on orders above Rs 1,000 (maximum Rs 100).
+
+Q: My EMI is still showing on my card statement after the return. What should I do?
+A: The bank takes 7 to 10 business days to cancel EMI and up to 2 billing cycles to reverse interest. If it stays beyond that, share the ARN with your bank.
+
+Q: What happens to the coupon I used?
+A: The coupon is not reissued for returns after delivery. You get back only what you actually paid.

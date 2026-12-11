@@ -1,0 +1,209 @@
+NOVACART RETURN POLICY
+Document ID: NC-POL-RET-004
+Version: 4.2
+Effective date: 1 January 2026
+Last updated: 15 November 2026
+Applies to: All orders placed on NovaCart website, Android app and iOS app in India
+Owner: Customer Experience & Policy Team
+
+=====================================================================
+SECTION 1.1 — OVERVIEW OF THE RETURN POLICY
+[NovaCart | Policy: Returns | Topic: Overview]
+=====================================================================
+NovaCart lets customers return most products if the return request is raised inside the return window of that product category. The return window is counted in calendar days (not business days) from the DELIVERY DATE shown in the order tracking page, unless the product needs installation (see Section 1.4).
+
+A return request must be raised from "My Orders" > "Return/Replace" in the app or website, or through the support agent. Requests raised after the window closes at 11:59 PM IST on the last day will be rejected by the system. Support agents may approve an exception only in the cases listed in Section 1.9.
+
+There are four valid return reasons:
+1. Product is defective or not working (DOA or Dead on Arrival).
+2. Product is damaged on arrival (physical damage or broken seal).
+3. Wrong or incomplete product delivered (wrong model, wrong colour, missing accessory, missing item).
+4. Change of mind or "No longer needed" (allowed only for categories marked "Yes" in Section 1.2).
+
+=====================================================================
+SECTION 1.2 — RETURN WINDOW BY PRODUCT CATEGORY
+[NovaCart | Policy: Returns | Topic: Return windows]
+=====================================================================
+Category: Mobile phones and tablets
+- Return window: 10 days from delivery
+- Change of mind allowed: No (only defective, damaged or wrong item)
+- Notes: Unboxing video recommended. IMEI must match the invoice.
+
+Category: Laptops and computers
+- Return window: 10 days from delivery
+- Change of mind allowed: No
+- Notes: Serial number and invoice must match. Factory reset is mandatory before pickup.
+
+Category: Televisions
+- Return window: 10 days from installation date (maximum 15 days from delivery)
+- Change of mind allowed: No
+- Notes: Original packaging and remote, stand and wall-mount kit must be returned.
+
+Category: Large appliances (washing machines, refrigerators, air conditioners, microwave ovens above 30 litres)
+- Return window: 10 days from installation date (maximum 15 days from delivery)
+- Change of mind allowed: No
+- Notes: Return is allowed only after a technician visit confirms the fault, except for transit damage and wrong item.
+
+Category: Small kitchen and home appliances (mixers, air fryers, kettles, irons)
+- Return window: 10 days from delivery
+- Change of mind allowed: Yes, if unused and in sealed original packaging.
+
+Category: Headphones, earbuds, speakers and smartwatches
+- Return window: 7 days from delivery
+- Change of mind allowed: Yes for speakers and smartwatches if hygiene seal is intact. No for in-ear earbuds once the seal is broken.
+
+Category: Fashion (clothing, bags, accessories)
+- Return window: 30 days from delivery
+- Change of mind allowed: Yes. Tags must be attached, item unwashed and unworn.
+
+Category: Footwear
+- Return window: 30 days from delivery
+- Change of mind allowed: Yes. Shoes must be unworn, in original box with tags.
+
+Category: Innerwear, swimwear, socks and personal hygiene items
+- Return window: Not returnable (except if wrong or damaged item is delivered, report within 48 hours).
+
+Category: Books and stationery
+- Return window: 7 days from delivery
+- Change of mind allowed: No. Only damaged, wrong or misprinted copies.
+
+Category: Beauty and personal care
+- Return window: 7 days from delivery
+- Change of mind allowed: Only if the product is sealed and unopened.
+
+Category: Grocery, perishables and fresh items
+- Return window: Report within 48 hours of delivery with photos. Items are not returned physically; refund or replacement is given if the issue is verified.
+
+Category: Gift cards, digital goods, software licences and e-vouchers
+- Not returnable.
+
+=====================================================================
+SECTION 1.3 — CONDITIONS FOR ACCEPTING A RETURN
+[NovaCart | Policy: Returns | Topic: Return conditions]
+=====================================================================
+A returned item is accepted only if ALL the following are true:
+1. The product is returned in original condition with all accessories, manuals, warranty cards, freebies and free gifts included in the shipment.
+2. The original box, inner packaging and invoice are included. For electronics, the box must not carry extra labels or markings other than the courier label.
+3. The product has no physical damage caused by the customer, such as cracks, dents, liquid damage, burn marks or missing parts.
+4. Serial number, IMEI or batch number matches the one recorded at dispatch.
+5. Any personal data has been removed. For phones, tablets and laptops the customer must sign out of Apple ID, Google account, Mi Account or Microsoft account and turn off "Find My Device" before the pickup.
+6. For fashion and footwear: tags attached, no perfume, stain, wash marks or alterations.
+
+If an item fails any condition during Quality Check (QC), the return is marked "QC Failed". The customer gets a notification within 24 hours with photos of the issue and the item is shipped back to the customer at no charge. The customer can appeal within 3 days (see Section 1.8).
+
+=====================================================================
+SECTION 1.4 — RETURN WINDOW FOR PRODUCTS THAT NEED INSTALLATION
+[NovaCart | Policy: Returns | Topic: Installation products]
+=====================================================================
+Products that need installation: televisions above 32 inches, washing machines, refrigerators, air conditioners, water purifiers, chimneys and geysers.
+
+1. NovaCart schedules the free installation or demo visit within 48 hours of delivery in metro cities (Delhi NCR, Mumbai, Bengaluru, Hyderabad, Chennai, Kolkata, Pune) and within 72 hours in other cities. In remote locations it may take up to 5 days.
+2. The return window starts on the installation date. The maximum cap is 15 days from delivery, even if installation was delayed by the customer.
+3. If the installation visit shows that the product is faulty, the technician raises a "Technician Report" and the return or replacement is approved without further QC delay.
+4. If the customer refuses installation and wants to return a sealed product, the return window of 10 days from delivery applies and this will be treated as change of mind. Change of mind is not allowed for large appliances, so the request will be rejected unless the product is damaged or wrong.
+5. Uninstalling the product for return is done by the technician at no cost. Customers should not uninstall the product themselves.
+
+=====================================================================
+SECTION 1.5 — RETURN, REPLACEMENT AND EXCHANGE: WHAT IS THE DIFFERENCE
+[NovaCart | Policy: Returns | Topic: Return vs replacement vs exchange]
+=====================================================================
+RETURN: customer sends the item back and receives a refund (see Refund Policy document NC-POL-REF-003).
+
+REPLACEMENT: customer sends back the item and receives the same product (same model and colour) in exchange. Replacement is offered for defective, damaged or wrong items if the stock is available. If the item is out of stock, the customer can choose a full refund.
+
+EXCHANGE: customer swaps the item for a different size or colour. Exchange is available only for fashion and footwear, within 30 days, and subject to stock. If the new item costs more, the customer pays the difference. If it costs less, the difference is refunded to the original payment method within 5 to 7 business days.
+
+A replacement can be requested only once per order item. If the replacement is also defective, the customer is offered a full refund or a service-centre repair under warranty.
+
+=====================================================================
+SECTION 1.6 — HOW TO RAISE A RETURN REQUEST (STEP BY STEP)
+[NovaCart | Policy: Returns | Topic: Process]
+=====================================================================
+Step 1: Open the NovaCart app and go to My Orders.
+Step 2: Select the item and tap "Return/Replace". The button is visible only during the return window.
+Step 3: Choose the reason and upload photos or a short video (up to 30 seconds). For DOA, damaged and wrong item reasons, photos are mandatory.
+Step 4: Choose Refund or Replacement.
+Step 5: Select the pickup address and a pickup slot. Slots are 9 AM to 1 PM or 1 PM to 6 PM.
+Step 6: Pack the item in the original box with the invoice and all accessories. Do not stick extra tape labels on the brand box.
+Step 7: Hand over the package to the pickup agent. The agent shares a 4-digit pickup OTP that the customer should confirm. The agent will give a pickup acknowledgement.
+
+Pickup attempts: The courier tries up to 3 times in 3 business days. If all 3 attempts fail because the customer was unavailable, the return request is automatically cancelled and the customer can raise it again if the window is still open.
+
+Pickup timeline: Pickup is usually done within 2 to 3 business days of the request in metro cities and within 3 to 5 business days elsewhere.
+
+=====================================================================
+SECTION 1.7 — RETURN SHIPPING FEES AND RESTOCKING CHARGES
+[NovaCart | Policy: Returns | Topic: Fees]
+=====================================================================
+1. Defective, damaged or wrong item: Return pickup is FREE. No restocking charge.
+2. Change of mind returns (only in allowed categories):
+   - Item value below Rs 2,000: pickup fee Rs 60
+   - Item value from Rs 2,000 to Rs 14,999: pickup fee Rs 120
+   - Item value Rs 15,000 and above: pickup fee Rs 250
+3. NovaCart Plus members get free pickup on change of mind returns, up to 5 free returns per calendar month. From the 6th return in a month the normal fee applies.
+4. The pickup fee is deducted from the refund amount.
+5. Restocking charge: 0 for all categories, except for opened small appliances returned for change of mind, where a 10% restocking fee applies (minimum Rs 100).
+6. Free gifts or bundled items must also be returned. If a free gift is missing, its MRP (maximum retail price) is deducted from the refund.
+
+=====================================================================
+SECTION 1.8 — QUALITY CHECK (QC) AND APPEALS
+[NovaCart | Policy: Returns | Topic: QC process]
+=====================================================================
+After pickup, the package reaches the NovaCart returns warehouse in 2 to 5 business days. QC is completed within 48 hours of the warehouse receiving the item. QC covers: packaging check, accessory count, serial number match, physical damage check and a functional test (for electronics).
+
+QC outcomes:
+- QC Passed: refund is initiated immediately (see Refund Policy for timelines).
+- QC Failed: item is returned to the customer within 7 to 10 days and no refund is processed.
+- QC Partial: refund minus deductions (for example missing accessory or minor cosmetic damage). The deduction is shown with photo proof.
+
+Appeal: Customer can appeal a QC Failed or QC Partial decision within 3 days by replying to the notification or by contacting support. A senior reviewer responds within 2 business days. The decision of the appeals team is final.
+
+=====================================================================
+SECTION 1.9 — EXCEPTIONS THAT SUPPORT AGENTS CAN APPROVE
+[NovaCart | Policy: Returns | Topic: Exceptions]
+=====================================================================
+Level 1 support agents can approve the following without escalation:
+1. Return window extension of up to 2 days when the customer proves a delivery or installation delay caused by NovaCart (for example, the technician visited on day 6 instead of day 2).
+2. Return of a product delivered during a declared weather or festival delay, if the customer was informed of the delay by SMS.
+3. One-time courtesy return for NovaCart Plus members on orders above Rs 5,000, up to 2 days after the window closes, once per 12 months.
+
+Level 2 supervisors can approve:
+1. Window extension up to 7 days for documented medical emergencies or serious service failures.
+2. Return of an item that is partly used if the manufacturer confirms a manufacturing fault, with a service-centre report.
+
+Agents cannot approve: returns of innerwear, digital goods or gift cards; returns outside 15 days without Level 2 approval; any return where the serial number does not match.
+
+=====================================================================
+SECTION 1.10 — SPECIAL RETURN RULES DURING SALE EVENTS
+[NovaCart | Policy: Returns | Topic: Sale events]
+=====================================================================
+During the NovaCart Big Savings Days (annual sale: 6 October 2026 to 12 October 2026) and the Year End Sale (20 December 2026 to 31 December 2026):
+1. Normal return windows apply. There is no shorter window for sale items.
+2. For orders delivered between 1 December 2026 and 31 December 2026, the change of mind window for Fashion and Footwear is extended to 45 days (until 14 February 2027 at the latest).
+3. Flash-sale and "Final Clearance" items marked "No Return" on the product page cannot be returned for change of mind, but can be returned if defective, damaged or wrong.
+4. If a product is returned and the customer bought it with a coupon, the coupon is NOT reissued unless the order was cancelled before shipping. The refund amount is the actual amount paid after the coupon discount.
+
+=====================================================================
+SECTION 1.11 — FREQUENTLY ASKED QUESTIONS ON RETURNS
+[NovaCart | Policy: Returns | Topic: FAQ]
+=====================================================================
+Q: I received my phone on 3 November. Until what date can I return it?
+A: Mobile phones have a 10-day return window from delivery. The last day is 13 November at 11:59 PM IST.
+
+Q: I received my washing machine on 2 December but the technician installed it on 5 December. What is my return deadline?
+A: The window is 10 days from the installation date, so until 15 December. The cap is 15 days from delivery, which is 17 December, so 15 December applies.
+
+Q: Can I return earbuds because I do not like the sound?
+A: No. In-ear earbuds are not returnable for change of mind once the hygiene seal is broken. They can be returned if defective, damaged or wrong.
+
+Q: Will I be charged for the return pickup if my product is defective?
+A: No. Pickup is free for defective, damaged or wrong items.
+
+Q: What if the pickup agent does not come?
+A: The courier tries 3 times within 3 business days. If the agent has not visited, contact support and the pickup will be rescheduled without losing the return window.
+
+Q: I lost the original box. Can I still return?
+A: Boxes for electronics are mandatory. Without the original box, a deduction of up to 10% of the product price can be applied, or the return can be rejected for phones and laptops.
+
+Q: I bought a T-shirt on 10 December. What is the last return date?
+A: Fashion has a 30 day window, but for orders delivered in December the change of mind window is 45 days. If delivered on 12 December, the last day is 26 January 2027.

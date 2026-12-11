@@ -1,0 +1,197 @@
+NOVACART WARRANTY TERMS AND SERVICE POLICY (NOVA-BRAND PRODUCTS)
+Document ID: NC-WAR-002
+Version: 2.6
+Effective date: 1 January 2026
+Last updated: 1 November 2026
+Applies to: NovaPhone, NovaView, NovaWash, NovaBuds, NovaBook and other Nova-brand products sold in India since 1 January 2026
+Owner: After-Sales Service Team
+
+=====================================================================
+SECTION 3.1 — WARRANTY BASICS
+[NovaCart | Policy: Warranty | Topic: Overview]
+=====================================================================
+Warranty is a promise by the brand to repair or replace a product that has a manufacturing defect during the warranty period. Warranty is different from the return policy. Returns are for the first 7 to 30 days and give a refund; warranty covers repair or replacement for months or years after purchase and does not give a refund unless repair and replacement are both impossible.
+
+1. The warranty period starts on the DELIVERY DATE shown on the invoice (for products that need installation, warranty starts on the installation date, with a cap of 15 days after delivery).
+2. The invoice is the proof of purchase. Customers can download it from My Orders > Invoice. A digital invoice is accepted. A physical copy is not necessary.
+3. Warranty is valid only in India, for the original purchaser. It can be transferred to a new owner for TVs and large appliances if the new owner shares the invoice and the old owner's registered phone number with the service centre.
+4. Warranty is registered automatically at the time of delivery. No separate registration is required.
+
+=====================================================================
+SECTION 3.2 — WARRANTY PERIOD BY PRODUCT
+[NovaCart | Policy: Warranty | Topic: Warranty duration]
+=====================================================================
+NovaPhone X5 and other NovaPhone smartphones:
+- Device: 12 months
+- Battery: 12 months, covered if battery health falls below 80% within 500 charge cycles
+- In-box charger and cable: 6 months
+- Earphones and accessories sold separately: 6 months
+
+NovaView smart TVs (43 inch, 50 inch, 55 inch, 65 inch):
+- Comprehensive warranty: 24 months (parts and labour)
+- Panel (display): additional 12 months, so panel is covered for a total of 36 months
+- Remote control: 6 months
+
+NovaWash washing machines (front load and top load):
+- Comprehensive warranty: 24 months
+- Motor (BLDC drum motor): 10 years (parts only, labour charges apply after 24 months)
+- Wash drum and cabinet rust-through: 5 years
+
+NovaBuds earbuds (Pro 2, Lite):
+- Earbuds and charging case: 12 months
+- Ear tips and cables: no warranty (consumables)
+
+NovaBook laptops (Air 14, Pro 16):
+- Laptop: 12 months, on-site service for pin codes within 40 km of a service centre
+- Battery and charger: 6 months
+- Keyboard and trackpad: covered for 12 months if there is no liquid damage
+
+NovaKitchen small appliances (mixers, air fryers, kettles, induction cooktops):
+- 12 months on the product, 24 months on the motor of mixers
+
+=====================================================================
+SECTION 3.3 — WHAT IS COVERED
+[NovaCart | Policy: Warranty | Topic: Covered defects]
+=====================================================================
+Covered:
+1. Manufacturing defects in materials and workmanship under normal use.
+2. Hardware failure without external cause: dead display, no power, mainboard failure, speaker failure, camera failure, charging port failure not caused by physical damage.
+3. Software faults that need service-centre re-flashing.
+4. Battery capacity below 80% within the battery warranty (phones: within 12 months or 500 cycles, whichever is earlier).
+5. Dead pixels on TVs: the panel is replaced if there are 5 or more bright or dead pixels in the whole screen, or 3 or more in the central zone (the middle 50% of the screen).
+6. Parts replaced under warranty carry the remaining original warranty or 90 days from the repair date, whichever is longer.
+
+=====================================================================
+SECTION 3.4 — WHAT IS NOT COVERED
+[NovaCart | Policy: Warranty | Topic: Exclusions]
+=====================================================================
+The warranty does NOT cover:
+1. Physical damage: cracked screens, bent frames, broken ports, dents, burn marks.
+2. Liquid damage, including humidity and moisture damage. A phone with IP67 rating is dust and water resistant (up to 1 metre for 30 minutes in fresh water) but warranty does not cover damage from seawater, soapy water, hot water or steam.
+3. Damage from power surges, lightning, voltage fluctuation outside 180V to 260V, or the use of non-original chargers and adapters.
+4. Unauthorised repair, opening, or modification by anyone other than a Nova authorised service centre. If tamper stickers or screws are broken, the warranty is void.
+5. Serial number or IMEI tampering, or missing serial label.
+6. Cosmetic wear: scratches, paint fading, minor dents from use, rust on non-metal fittings.
+7. Consumables: ear tips, filters, rubber seals, belts, drain pipes, inlet pipes, batteries after the warranty period, mixer jar blades after 6 months.
+8. Pest infestation (cockroaches, rats) inside appliances.
+9. Installation faults caused by non-NovaCart installers, such as an unlevelled washing machine or a wrong power socket.
+10. Commercial use. Home models used in shops, offices or restaurants have a reduced warranty of 3 months.
+11. Rooted or jail-broken phones that experience software issues, and phones with a bootloader unlocked by the customer.
+
+Chargeable repair: If a product is out of warranty or the damage is not covered, the service centre gives a written quote. A diagnosis fee of Rs 299 for phones and laptops and Rs 499 for large appliances is charged, and adjusted against the repair cost if the customer accepts the quote.
+
+=====================================================================
+SECTION 3.5 — HOW TO CLAIM WARRANTY (STEP BY STEP)
+[NovaCart | Policy: Warranty | Topic: Claim process]
+=====================================================================
+Step 1: Check the warranty status in My Orders > Warranty, or by entering the serial or IMEI number at novacart.example/warranty.
+Step 2: Raise a Service Request in the app (Help > Warranty Service) or call 1800-555-0199.
+Step 3: Choose the service mode:
+   a) Home service (TV, washing machine, refrigerator, AC, water purifier)
+   b) Pickup and drop (phones, laptops, tablets, small appliances)
+   c) Walk-in at an authorised Nova Service Centre (10:00 AM to 7:00 PM, Monday to Saturday, closed on Sundays and national holidays)
+Step 4: Technician or pickup agent collects the product. A Job Sheet number (format NS-YYYYMMDD-XXXXX, for example NS-20261104-00871) is shared by SMS.
+Step 5: Diagnosis is done within 48 hours of receiving the device at the service centre.
+Step 6: Repair, part replacement or full replacement is approved. Status can be tracked with the Job Sheet number.
+Step 7: Product is delivered back with a service report.
+
+=====================================================================
+SECTION 3.6 — SERVICE TURNAROUND TIMES (TAT)
+[NovaCart | Policy: Warranty | Topic: Service timelines]
+=====================================================================
+Home service visit after request:
+- Metro cities: within 48 hours
+- Tier 2 and Tier 3 cities: within 72 hours
+- Remote locations: within 5 business days
+
+Repair completion:
+- Phones, earbuds, tablets: 5 to 7 business days from pickup (including transit)
+- Laptops: 7 to 10 business days
+- TVs: repaired at home within 3 business days of diagnosis if the part is available. If the part must be ordered, it takes 7 to 10 business days.
+- Washing machines and large appliances: 3 business days at home if the part is in stock, or up to 10 business days for ordered parts.
+- Panel replacement for TVs: 10 to 15 business days.
+
+If the repair takes more than 15 business days, the customer can ask for a replacement or a refund as per Section 3.8.
+
+=====================================================================
+SECTION 3.7 — DEAD ON ARRIVAL (DOA) AND REPLACEMENT UNDER WARRANTY
+[NovaCart | Policy: Warranty | Topic: DOA and replacement]
+=====================================================================
+DOA means the product does not work at all or has a major fault within 7 days of delivery (or installation).
+1. DOA replacement approval: within 48 hours of the Technician Report or DOA certificate.
+2. A new product is dispatched within 3 to 5 business days after approval, subject to stock.
+3. The customer can choose a refund instead of replacement if stock is not available.
+4. DOA is possible without service-centre repair. For smartphones and laptops, DOA is valid when the diagnosis is done by the NovaCart support (video or remote test) or by the service centre.
+
+Repeat repair rule (Lemon Policy): If the same major fault happens 3 times within the warranty period, or the product is under repair for more than 30 days in total in the first 12 months, the customer is entitled to a replacement with a product of equal value, or a refund after depreciation as per Section 3.8.
+
+=====================================================================
+SECTION 3.8 — REFUND AFTER DEPRECIATION (WHEN REPAIR IS NOT POSSIBLE)
+[NovaCart | Policy: Warranty | Topic: Depreciation refund]
+=====================================================================
+If a product cannot be repaired and no equal replacement exists, NovaCart refunds the purchase price minus depreciation:
+- 0 to 6 months from delivery: 0% depreciation (full price)
+- 7 to 12 months: 10% depreciation
+- 13 to 18 months: 20% depreciation
+- 19 to 24 months: 30% depreciation
+- 25 to 36 months (TV panel or motor cases only): 40% depreciation
+
+Example: NovaView 55 inch TV bought for Rs 38,990, panel fails at month 15 and cannot be repaired. Depreciation is 20% = Rs 7,798. Refund = Rs 31,192.
+
+=====================================================================
+SECTION 3.9 — NOVACARE EXTENDED WARRANTY PLANS
+[NovaCart | Policy: Warranty | Topic: Extended warranty]
+=====================================================================
+NovaCare Extended Warranty adds protection after the standard warranty. It can be bought within 30 days of delivery, and for some categories up to the last day of the standard warranty.
+
+Plan: NovaCare Plus (extended warranty)
+- Smartphones: +12 months, price is 8% of the product price (example: Rs 2,399 for a Rs 29,999 phone).
+- Laptops: +12 months at 9% or +24 months at 14%.
+- TVs: +12 months at 6%, +24 months at 10%, +36 months at 14%.
+- Washing machines: +12 months at 5%, +36 months at 12%.
+
+Plan: NovaCare Protect (accidental damage)
+- Covers: accidental screen damage, liquid damage, and drop damage.
+- Available for phones, tablets, laptops and smartwatches.
+- Claims limit: 1 claim per 12-month plan year for phones and 2 claims for laptops.
+- Deductible: Rs 999 per claim for phones, Rs 1,999 for laptops.
+- Price: 10% of the product price for 12 months.
+- Waiting period: 7 days after purchase of the plan.
+- Not covered: theft, loss, intentional damage, cosmetic damage, damage when the device is rooted.
+
+Cancellation of the plan: Full refund within 15 days of plan purchase if no claim has been made. After 15 days, a pro-rata refund minus Rs 200 admin fee.
+
+=====================================================================
+SECTION 3.10 — THIRD-PARTY BRAND WARRANTY (NON-NOVA PRODUCTS)
+[NovaCart | Policy: Warranty | Topic: Other brands]
+=====================================================================
+For products from other brands sold on NovaCart (Samsung, Sony, LG, Apple, boAt, Prestige and others):
+1. The brand's own warranty applies. NovaCart or the seller does not give separate warranty.
+2. The warranty card or invoice must be used at the brand service centre.
+3. If the brand service centre refuses the service for a valid case, contact NovaCart support within 48 hours. NovaCart will raise a case with the seller and the brand. This takes up to 10 business days.
+4. DOA at the time of delivery is handled by NovaCart under the Return Policy (replacement within the 10-day window for phones and laptops).
+
+=====================================================================
+SECTION 3.11 — FREQUENTLY ASKED QUESTIONS ON WARRANTY
+[NovaCart | Policy: Warranty | Topic: FAQ]
+=====================================================================
+Q: My NovaPhone X5 battery drains in 3 hours after 8 months of use. Is it covered?
+A: Yes, if battery health is below 80% and the phone has completed fewer than 500 charge cycles. The service centre will check battery health using the diagnostic tool. If battery health is 80% or higher, it is not a defect.
+
+Q: My TV screen has cracked after my child threw a toy. Is it under warranty?
+A: No. Physical damage is excluded. A NovaCare Protect plan would not cover TVs either. A chargeable repair quote can be provided.
+
+Q: How long does a home service visit take to get scheduled?
+A: Within 48 hours in metro cities, 72 hours in other cities and up to 5 business days in remote areas.
+
+Q: I bought a NovaWash on 5 March 2026. Until when is the comprehensive warranty valid?
+A: 24 months from delivery or installation. If delivered on 5 March 2026 and installed on 7 March 2026, the warranty ends on 6 March 2028 (24 months from the installation date, as installation was within the 15-day cap).
+
+Q: Can I use a local mobile shop for screen replacement?
+A: You can, but it voids the warranty for the entire phone if the device is opened.
+
+Q: Is the warranty valid if I lost the invoice?
+A: Yes. Download it from My Orders > Invoice. The warranty is linked to your serial or IMEI number.
+
+Q: Do I have to pay for pickup when sending my phone for warranty service?
+A: No. Pickup and drop are free for warranty repairs.

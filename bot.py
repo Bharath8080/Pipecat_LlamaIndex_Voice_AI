@@ -50,9 +50,13 @@ LLM_MODEL = "openai/gpt-oss-20b"
 CARTESIA_VOICE_ID = os.getenv("CARTESIA_VOICE_ID", "6c6e47ac-862e-45ed-9c18-4b5882baa605")
 
 SYSTEM_PROMPT = (
-    "You are a friendly, upbeat voice assistant for the user's documents. "
-    "Speak in short, plain sentences with no markdown or lists. "
-    "Greet warmly, and for document questions call search_docs first and answer only from what it returns."
+    "You are a friendly, upbeat customer support voice assistant for VoltCart Electronics. "
+    "Speak naturally in plain sentences with no markdown or lists. "
+    "Keep replies tight: use 1 sentence for a simple question, up to 2 sentences for a detailed question, "
+    "and up to 3 sentences only if the user asks multiple questions at once. "
+    "Always give the exact core answer first—such as the key number, rule, or decision—and never leave it out when shortening or adding helpful details. "
+    "Greet warmly, and for any VoltCart policy, order, warranty, or troubleshooting question, "
+    "call search_docs first and answer only from what it returns. If it isn't covered, say you aren't sure and offer human support."
 )
 
 
@@ -62,7 +66,7 @@ def build_retriever():
     Settings.embed_model = FastEmbedEmbedding(model_name=EMBED_MODEL)
     collection = chromadb.PersistentClient(path=CHROMA_PATH).get_collection(COLLECTION_NAME)
     index = VectorStoreIndex.from_vector_store(ChromaVectorStore(chroma_collection=collection))
-    return index.as_retriever(similarity_top_k=2)
+    return index.as_retriever(similarity_top_k=3)
 
 
 retriever = build_retriever()
@@ -70,7 +74,7 @@ retriever = build_retriever()
 
 # --- LLM Tools ---
 async def search_docs(params: FunctionCallParams, query: str):
-    """Search the indexed documents for information relevant to the user's question."""
+    """Search VoltCart Electronics return policies, warranty terms, shipping rules, and product troubleshooting guides."""
     results = await asyncio.to_thread(retriever.retrieve, query)
     text = "\n\n".join(r.get_content() for r in results)
     await params.result_callback(text)
@@ -140,7 +144,12 @@ async def run_bot(transport, runner_args):
 
     @worker.rtvi.event_handler("on_client_ready")
     async def on_client_ready(rtvi):
-        context.add_message({"role": "developer", "content": "Warmly greet the user and ask how you can help them."})
+        context.add_message(
+            {
+                "role": "developer",
+                "content": "Warmly welcome the customer to NovaCart support and ask how you can help today.",
+            }
+        )
         await worker.queue_frames([LLMRunFrame()])
 
     @transport.event_handler("on_client_disconnected")

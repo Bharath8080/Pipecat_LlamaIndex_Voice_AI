@@ -1,0 +1,158 @@
+NOVACART CUSTOMER SUPPORT HANDBOOK: CONTACT, SLA, ESCALATION, ACCOUNT AND NOVACART PLUS
+Document ID: NC-SUP-006
+Version: 2.9
+Last updated: 25 November 2026
+Owner: Customer Support Operations
+
+=====================================================================
+SECTION 10.1 — SUPPORT CHANNELS AND WORKING HOURS
+[NovaCart | Policy: Support | Topic: Contact channels]
+=====================================================================
+- Phone (toll free): 1800-555-0199. Available 8:00 AM to 10:00 PM IST, 7 days a week including holidays. Languages: English, Hindi, Telugu, Tamil, Kannada, Malayalam, Marathi and Bengali.
+- Chat (in the app: Help > Chat with us): 24 x 7. A virtual assistant answers first. A human agent joins in a median of 3 minutes during 8:00 AM to 10:00 PM, and in a median of 25 minutes outside those hours.
+- Email: support@novacart.example. Reply within 24 hours (48 hours on Sundays and holidays).
+- WhatsApp: +91 90000 55501. 9:00 AM to 9:00 PM.
+- Service Centre walk-in: 10:00 AM to 7:00 PM, Monday to Saturday, closed on Sundays and national holidays.
+- Grievance Officer: grievance@novacart.example. Acknowledges within 48 hours and resolves within 30 days.
+- Peak hours with longer waiting: 11:00 AM to 2:00 PM and 7:00 PM to 9:00 PM. Best time to call: 8:00 AM to 10:00 AM.
+
+=====================================================================
+SECTION 10.2 — SERVICE LEVEL AGREEMENTS (SLA)
+[NovaCart | Policy: Support | Topic: SLA]
+=====================================================================
+Priority P1 (critical): payment deducted but order not placed, safety issue (smoke, burning smell, electric shock), fraud or account hacked.
+- First response: within 15 minutes. Resolution target: 24 hours.
+
+Priority P2 (high): defective or damaged item, wrong item, refund delay beyond the timeline, delivery not received.
+- First response: within 1 hour. Resolution target: 3 business days.
+
+Priority P3 (medium): return pickup delay, warranty service scheduling, invoice requests, address changes.
+- First response: within 4 hours. Resolution target: 5 business days.
+
+Priority P4 (low): general questions, feedback, product information.
+- First response: within 24 hours. Resolution target: 7 business days.
+
+Safety issues: if a product emits smoke, sparks or a burning smell, the customer should switch it off and unplug it immediately, move away, and not use the item. Support will arrange an urgent pickup within 24 hours and a full refund without QC, regardless of the return window.
+
+=====================================================================
+SECTION 10.3 — ESCALATION MATRIX
+[NovaCart | Policy: Support | Topic: Escalation levels]
+=====================================================================
+Level 1: Support agent. Handles returns, refunds, tracking, simple warranty and policy queries.
+Level 2: Senior agent or team supervisor. Handles exceptions listed in Return Policy Section 1.9, refund trace, repeated failure and complaints after 2 contacts. Response within 24 hours.
+Level 3: Customer Experience Manager. Handles escalated complaints unresolved after 7 business days or high-value orders above Rs 50,000. Response within 48 hours.
+Level 4: Nodal Officer. Handles regulatory and legal complaints. Response within 72 hours.
+Level 5: Grievance Officer (as per the Consumer Protection (E-Commerce) Rules, 2020). Acknowledgement within 48 hours and redressal within 1 month.
+
+Customers can also approach the National Consumer Helpline at 1915 or the e-Daakhil portal if the matter is not resolved.
+
+Escalation trigger: the customer has contacted the support 3 times for the same issue, or the SLA has been breached, or the customer asks for a supervisor. Agents must create a ticket and provide the ticket ID (format NC-T-YYMMDD-XXXXX, for example NC-T-261130-04512).
+
+=====================================================================
+SECTION 10.4 — COMPENSATION AND GOODWILL GUIDELINES
+[NovaCart | Policy: Support | Topic: Compensation]
+=====================================================================
+1. Delayed refund (more than 10 business days beyond the stated timeline): Rs 100 wallet credit.
+2. Delayed delivery (more than 3 days after promised date) for NovaCart Plus members: Rs 50 wallet credit.
+3. Missed technician visit (the technician does not show up within the slot): Rs 200 wallet credit and a priority visit within 24 hours.
+4. Wrong item delivered: pickup free, and a Rs 100 coupon valid for 30 days.
+5. Repeat service failure (the same fault in the same product 3 times): replacement or refund per Warranty Terms Section 3.7, and Rs 500 goodwill credit.
+6. Agents can give goodwill credits up to Rs 200 on their own. Above Rs 200 and up to Rs 1,000 needs Level 2 approval. Above Rs 1,000 needs Level 3.
+
+=====================================================================
+SECTION 10.5 — NOVACART PLUS MEMBERSHIP
+[NovaCart | Program: Plus | Topic: Membership benefits]
+=====================================================================
+- Price: Rs 499 per year (or Rs 59 per month). Free 30-day trial for new customers. Auto-renewal can be turned off in Account > NovaCart Plus.
+- Free delivery on all orders with no minimum order value.
+- Express Delivery: same-day (orders before 12:00 noon in metro pin codes) and next day.
+- Free change-of-mind pickups, up to 5 a month.
+- Early access: Plus members get access to sale events 12 hours before others. For the Big Savings Days 2026 (6 to 12 October), early access began on 5 October 2026 at 12:00 noon.
+- 5% NovaCoins cashback on NovaCart-brand products (maximum 500 coins per order). 1 NovaCoin = Re 1.
+- Priority support: a dedicated queue with a median wait time of under 60 seconds.
+- Cancellation: a full refund within 7 days of purchase if no benefit has been used. After that, no refund for the remaining period, but benefits continue until the end of the term.
+
+=====================================================================
+SECTION 10.6 — NOVACOINS, WALLET AND COUPONS
+[NovaCart | Program: Rewards | Topic: Coins, wallet and coupons]
+=====================================================================
+NovaCoins:
+- Earned on delivered orders (1% for general orders and 5% for Plus members on NovaCart-brand products).
+- Credited 7 days after delivery, after the return window for most items. If the item is returned, the coins are reversed.
+- Validity: 12 months from credit. Maximum use per order: 20% of the order value.
+
+NovaCart Wallet:
+- No expiry. Can be loaded with up to Rs 50,000. KYC is required above Rs 10,000.
+- Receives refunds, cashbacks and gift cards.
+
+Coupons:
+- Each coupon states its validity, minimum order value and category. One coupon per order unless the terms say otherwise.
+- Coupons cannot be combined with NovaCoins above the 20% limit.
+- A coupon is not refunded when the order is returned after delivery (see Refund Policy Section 2.11).
+- Bank offers (for example 10% instant discount on HDFC credit cards up to Rs 1,500 on orders above Rs 10,000) are shown at checkout. If the order is cancelled or returned, the bank discount is also reversed, and the refund is the amount actually paid.
+
+=====================================================================
+SECTION 10.7 — ACCOUNT, PRIVACY AND SECURITY
+[NovaCart | Policy: Account | Topic: Account and security]
+=====================================================================
+1. Login uses mobile number plus OTP. OTP is valid for 5 minutes. After 5 wrong attempts, the account is locked for 30 minutes.
+2. NovaCart staff never ask for OTP, card number, CVV, UPI PIN or passwords. Report any such call to support or to the cybercrime portal (cybercrime.gov.in) or call 1930.
+3. Account deletion: Account > Settings > Delete account. The deletion takes 30 days. It can be cancelled during that time. Orders in progress, wallet balance and open returns must be settled first.
+4. Data: invoices and tax records are stored for 8 years as required by law. Personal data is deleted within 90 days after account deletion except the data that must be retained.
+5. Changing the registered mobile number: needs OTP on both the old and the new number. If the old number is lost, the customer must submit an ID proof and a recent invoice, which takes 3 business days.
+6. Fake website, call or message: official website domain is novacart.example. The app is only on Google Play and Apple App Store.
+
+=====================================================================
+SECTION 10.8 — INVOICES, GST AND PRODUCT AUTHENTICITY
+[NovaCart | Policy: Account | Topic: Invoice and GST]
+=====================================================================
+1. Invoice: available in My Orders after the item is shipped. It is also emailed. For items from different sellers, each seller issues a separate invoice.
+2. GST invoice: add the GSTIN at checkout or within 24 hours of placing the order. A GSTIN cannot be added after the order is delivered. Input tax credit is available to registered businesses.
+3. Typical GST rates: smartphones and laptops 18%, televisions 18% (for above 32 inch), washing machines 18%, earbuds 18%, books 0%, apparel under Rs 1,000 5% and above Rs 1,000 12%.
+4. Authenticity: products sold by NovaCart Assured sellers are verified. If a product is found counterfeit, NovaCart provides a full refund and a Rs 500 coupon under the A-to-Z authenticity promise within the return window, extended to 30 days for counterfeit cases.
+5. Warranty and invoice name: invoice name and phone number can be changed within 24 hours of order placement.
+
+=====================================================================
+SECTION 10.9 — QUICK DECISION GUIDE FOR AGENTS
+[NovaCart | Policy: Support | Topic: Agent decision guide]
+=====================================================================
+If the customer says "The product is not working":
+- Delivered 0 to 7 days ago: treat as DOA. Offer replacement (approved in 48 hours) or refund. For phones and laptops, support runs a remote diagnosis, and for TV and large appliances a technician visit is booked.
+- Delivered 8 to 10 days ago (phones, laptops) or within the return window for the category: offer return for a defective item or a warranty service.
+- Beyond the return window but within the warranty: raise a warranty service request.
+- Beyond the warranty: provide a chargeable repair quote with the diagnosis fee (Rs 299 for phones and laptops, Rs 499 for large appliances).
+
+If the customer says "I don't like it" or "Wrong size":
+- Fashion within 30 days (45 days for December deliveries): allow return or exchange.
+- Electronics: change of mind is not allowed. Offer troubleshooting or the manufacturer service.
+
+If the customer says "I want my money back":
+- Confirm the status: not shipped (cancel, refund in 3 to 7 days), shipped (reject the delivery), delivered (see return window), already returned (check the refund status and the ARN).
+
+If the customer is angry or threatens legal action:
+- Stay polite, apologise for the inconvenience, take ownership, create the ticket, give the ticket ID and a callback time, and escalate to Level 2 right away.
+
+=====================================================================
+SECTION 10.10 — GENERAL CUSTOMER FAQ
+[NovaCart | Policy: Support | Topic: FAQ]
+=====================================================================
+Q: What are your customer care timings?
+A: Phone support is available from 8:00 AM to 10:00 PM IST, every day. Chat is available 24 hours.
+
+Q: What is the toll-free customer care number?
+A: 1800-555-0199.
+
+Q: How do I get a copy of my invoice?
+A: My Orders > select the order > Download Invoice. Available once the item is shipped.
+
+Q: I already contacted support three times and no one resolved my issue. What next?
+A: Ask for escalation to Level 2 or 3. You can also email the Grievance Officer at grievance@novacart.example. They acknowledge in 48 hours.
+
+Q: Is NovaCart Plus worth it?
+A: For customers who place more than 1 order a month, free delivery and the express delivery usually repay the Rs 499 yearly fee in about 5 orders of less than Rs 499, or earlier if you use the free change-of-mind pickups.
+
+Q: How soon will I hear back when I send an email?
+A: Within 24 hours, or 48 hours on Sundays and holidays.
+
+Q: Product emits smoke or burning smell. What should I do?
+A: Switch it off, unplug it, move away from it and call 1800-555-0199 immediately. NovaCart arranges a priority pickup within 24 hours and a full refund without QC, whatever the return window.
