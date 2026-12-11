@@ -9,7 +9,6 @@ dependencies = [
     "fastembed>=0.9.1",
     "llama-index-core>=0.14.26",
     "llama-index-embeddings-fastembed>=0.8.0",
-    "llama-index-embeddings-google-genai>=0.7.0",
     "llama-index-llms-groq>=0.7.0",
     "llama-index-vector-stores-chroma>=0.7.0",
     "pipecat-ai-tail>=1.0.0",

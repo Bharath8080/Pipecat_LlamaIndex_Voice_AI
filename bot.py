@@ -11,6 +11,7 @@ from llama_index.vector_stores.chroma import ChromaVectorStore
 
 from pipecat.audio.turn.smart_turn.local_smart_turn_v3 import LocalSmartTurnAnalyzerV3
 from pipecat.audio.vad.silero import SileroVADAnalyzer
+from pipecat.audio.vad.vad_analyzer import VADParams
 
 from pipecat.frames.frames import LLMRunFrame
 
@@ -26,7 +27,7 @@ from pipecat.processors.aggregators.llm_response_universal import (
 from pipecat.runner.run import main
 from pipecat.runner.utils import create_transport
 
-from pipecat.services.cartesia.tts import CartesiaTTSService 
+from pipecat.services.cartesia.tts import CartesiaTTSService
 from pipecat.services.deepgram.stt import DeepgramSTTService
 from pipecat.services.assemblyai.stt import AssemblyAISTTService
 from pipecat.services.groq.llm import GroqLLMService
@@ -50,12 +51,12 @@ LLM_MODEL = "openai/gpt-oss-20b"
 CARTESIA_VOICE_ID = os.getenv("CARTESIA_VOICE_ID", "6c6e47ac-862e-45ed-9c18-4b5882baa605")
 
 SYSTEM_PROMPT = (
-    "You are a friendly, upbeat customer support voice assistant for VoltCart Electronics. "
+    "You are a friendly, upbeat customer support voice assistant for NovaCart. "
     "Speak naturally in plain sentences with no markdown or lists. "
     "Keep replies tight: use 1 sentence for a simple question, up to 2 sentences for a detailed question, "
     "and up to 3 sentences only if the user asks multiple questions at once. "
     "Always give the exact core answer first—such as the key number, rule, or decision—and never leave it out when shortening or adding helpful details. "
-    "Greet warmly, and for any VoltCart policy, order, warranty, or troubleshooting question, "
+    "Greet warmly, and for any NovaCart policy, order, warranty, or support question, "
     "call search_docs first and answer only from what it returns. If it isn't covered, say you aren't sure and offer human support."
 )
 
@@ -66,7 +67,7 @@ def build_retriever():
     Settings.embed_model = FastEmbedEmbedding(model_name=EMBED_MODEL)
     collection = chromadb.PersistentClient(path=CHROMA_PATH).get_collection(COLLECTION_NAME)
     index = VectorStoreIndex.from_vector_store(ChromaVectorStore(chroma_collection=collection))
-    return index.as_retriever(similarity_top_k=3)
+    return index.as_retriever(similarity_top_k=2)
 
 
 retriever = build_retriever()
@@ -74,7 +75,7 @@ retriever = build_retriever()
 
 # --- LLM Tools ---
 async def search_docs(params: FunctionCallParams, query: str):
-    """Search VoltCart Electronics return policies, warranty terms, shipping rules, and product troubleshooting guides."""
+    """Search NovaCart return, refund, warranty, shipping, and customer support policies."""
     results = await asyncio.to_thread(retriever.retrieve, query)
     text = "\n\n".join(r.get_content() for r in results)
     await params.result_callback(text)
@@ -88,9 +89,8 @@ async def run_bot(transport, runner_args):
         vad_force_turn_endpoint=False,  # Use AssemblyAI's built-in turn detection
         settings=AssemblyAISTTService.Settings(
             model="assemblyai-stt-3-7-realtime-agent",
-            # Optional: Tune turn detection timing
-            # min_turn_silence=80,  # Silence duration (ms) before a speculative end-of-turn check.
-            # max_turn_silence=550,  # Maximum silence (ms) before forcing end-of-turn
+            min_turn_silence=100,  # Silence duration (ms) before a speculative end-of-turn check.
+            max_turn_silence=550,  # Maximum silence (ms) before forcing end-of-turn
         ),
     )
     # stt = DeepgramSTTService(
@@ -109,12 +109,12 @@ async def run_bot(transport, runner_args):
         settings=GroqLLMService.Settings(
             model=LLM_MODEL,
             system_instruction=SYSTEM_PROMPT,
-            reasoning_effort=None  # faster replies for voice
+            reasoning_effort="low",  # faster replies for voice
         ),
     )
 
     context = LLMContext(tools=[search_docs])
-    vad = SileroVADAnalyzer()
+    vad = SileroVADAnalyzer(params=VADParams(stop_secs=0.2))
     turn = TurnAnalyzerUserTurnStopStrategy(turn_analyzer=LocalSmartTurnAnalyzerV3())
     user, assistant = LLMContextAggregatorPair(
         context,
