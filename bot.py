@@ -1,6 +1,7 @@
 # Run locally: python bot.py   then open http://localhost:7860/client
 from loguru import logger
 
+from pipecat.audio.turn.smart_turn.local_smart_turn_v3 import LocalSmartTurnAnalyzerV3
 from pipecat.audio.vad.silero import SileroVADAnalyzer
 from pipecat.audio.vad.vad_analyzer import VADParams
 
@@ -23,6 +24,10 @@ from pipecat.transports.daily.transport import DailyParams
 
 from pipecat.observers.user_bot_latency_observer import UserBotLatencyObserver
 
+from pipecat.turns.user_start import ExternalUserTurnStartStrategy, VADUserTurnStartStrategy
+from pipecat.turns.user_stop import TurnAnalyzerUserTurnStopStrategy
+from pipecat.turns.user_turn_strategies import UserTurnStrategies
+
 from pipecat.workers.runner import WorkerRunner
 
 from novacart_bot.rag import DirectRAGProcessor
@@ -41,6 +46,10 @@ async def run_bot(transport, runner_args):
         context,
         user_params=LLMUserAggregatorParams(
             vad_analyzer=SileroVADAnalyzer(params=VADParams(stop_secs=0.2)),
+            user_turn_strategies=UserTurnStrategies(
+                start=[VADUserTurnStartStrategy(), ExternalUserTurnStartStrategy()],
+                stop=[TurnAnalyzerUserTurnStopStrategy(turn_analyzer=LocalSmartTurnAnalyzerV3())],
+            ),
         ),
     )
 
