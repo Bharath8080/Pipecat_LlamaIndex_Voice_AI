@@ -1,5 +1,6 @@
 # Run locally: python bot.py   then open http://localhost:7860/client
-from pipecat.audio.turn.smart_turn.local_smart_turn_v3 import LocalSmartTurnAnalyzerV3
+from loguru import logger
+
 from pipecat.audio.vad.silero import SileroVADAnalyzer
 from pipecat.audio.vad.vad_analyzer import VADParams
 
@@ -20,14 +21,12 @@ from pipecat.runner.utils import create_transport
 from pipecat.transports.base_transport import TransportParams
 from pipecat.transports.daily.transport import DailyParams
 
-from pipecat.turns.user_stop import TurnAnalyzerUserTurnStopStrategy
-from pipecat.turns.user_turn_strategies import UserTurnStrategies
+from pipecat.observers.user_bot_latency_observer import UserBotLatencyObserver
 
 from pipecat.workers.runner import WorkerRunner
-from pipecat_tail.observer import TailObserver
 
+from novacart_bot.rag import DirectRAGProcessor
 from novacart_bot.services import create_llm, create_stt, create_tts
-from novacart_bot.tools import search_docs
 
 
 async def run_bot(transport, runner_args):
@@ -36,14 +35,12 @@ async def run_bot(transport, runner_args):
     llm = create_llm()
     tts = create_tts()
 
-    context = LLMContext(tools=[search_docs])
-    vad = SileroVADAnalyzer(params=VADParams(stop_secs=0.2))
-    turn = TurnAnalyzerUserTurnStopStrategy(turn_analyzer=LocalSmartTurnAnalyzerV3())
+    rag = DirectRAGProcessor()
+    context = LLMContext()
     user, assistant = LLMContextAggregatorPair(
         context,
         user_params=LLMUserAggregatorParams(
-            vad_analyzer=vad,
-            user_turn_strategies=UserTurnStrategies(stop=[turn]),
+            vad_analyzer=SileroVADAnalyzer(params=VADParams(stop_secs=0.2)),
         ),
     )
 
@@ -51,16 +48,23 @@ async def run_bot(transport, runner_args):
         transport.input(),
         stt,
         user,
+        rag,
         llm,
         tts,
         transport.output(),
         assistant,
     ])
 
+    latency_observer = UserBotLatencyObserver()
+
+    @latency_observer.event_handler("on_latency_breakdown")
+    async def on_latency_breakdown(observer, breakdown):
+        logger.info("\n" + "\n".join(breakdown.turn_contribution_lines()))
+
     worker = PipelineWorker(
         pipeline,
         params=PipelineParams(enable_metrics=True, enable_usage_metrics=True),
-        observers=[TailObserver()],
+        observers=[latency_observer],
     )
     runner = WorkerRunner(handle_sigint=runner_args.handle_sigint)
     await runner.add_workers(worker)
