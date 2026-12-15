@@ -1,11 +1,10 @@
 # Run locally: python bot.py   then open http://localhost:7860/client
 from loguru import logger
 
-from pipecat.audio.turn.smart_turn.local_smart_turn_v3 import LocalSmartTurnAnalyzerV3
 from pipecat.audio.vad.silero import SileroVADAnalyzer
 from pipecat.audio.vad.vad_analyzer import VADParams
 
-from pipecat.frames.frames import LLMRunFrame
+from pipecat.frames.frames import TTSSpeakFrame
 
 from pipecat.pipeline.pipeline import Pipeline
 from pipecat.pipeline.worker import PipelineParams, PipelineWorker
@@ -25,7 +24,7 @@ from pipecat.transports.daily.transport import DailyParams
 from pipecat.observers.user_bot_latency_observer import UserBotLatencyObserver
 
 from pipecat.turns.user_start import ExternalUserTurnStartStrategy, VADUserTurnStartStrategy
-from pipecat.turns.user_stop import TurnAnalyzerUserTurnStopStrategy
+from pipecat.turns.user_stop import ExternalUserTurnStopStrategy
 from pipecat.turns.user_turn_strategies import UserTurnStrategies
 
 from pipecat.workers.runner import WorkerRunner
@@ -48,7 +47,7 @@ async def run_bot(transport, runner_args):
             vad_analyzer=SileroVADAnalyzer(params=VADParams(stop_secs=0.2)),
             user_turn_strategies=UserTurnStrategies(
                 start=[VADUserTurnStartStrategy(), ExternalUserTurnStartStrategy()],
-                stop=[TurnAnalyzerUserTurnStopStrategy(turn_analyzer=LocalSmartTurnAnalyzerV3())],
+                stop=[ExternalUserTurnStopStrategy()],
             ),
         ),
     )
@@ -80,13 +79,7 @@ async def run_bot(transport, runner_args):
 
     @worker.rtvi.event_handler("on_client_ready")
     async def on_client_ready(rtvi):
-        context.add_message(
-            {
-                "role": "developer",
-                "content": "Warmly welcome the customer to NovaCart support and ask how you can help today.",
-            }
-        )
-        await worker.queue_frames([LLMRunFrame()])
+        await worker.queue_frames([TTSSpeakFrame("Welcome to NovaCart support, how can I help you today?")])
 
     @transport.event_handler("on_client_disconnected")
     async def on_client_disconnected(transport, client):

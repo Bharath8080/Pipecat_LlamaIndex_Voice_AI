@@ -33,6 +33,6 @@ class DirectRAGProcessor(FrameProcessor):
                 docs = "\n\n".join(r.get_content() for r in results)
                 if getattr(self, "_rag_msg", None) in msgs:
                     msgs.remove(self._rag_msg)
-                self._rag_msg = {"role": "developer", "content": f"Relevant NovaCart policy:\n{docs}"}
+                self._rag_msg = {"role": "system", "content": f"Relevant NovaCart policy:\n{docs}"}
                 msgs.insert(-1, self._rag_msg)
         await self.push_frame(frame, direction)

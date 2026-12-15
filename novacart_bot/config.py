@@ -10,8 +10,10 @@ COLLECTION_NAME = "rag_collection"
 EMBED_MODEL = "BAAI/bge-small-en-v1.5"  # must match ingest.py
 
 # Voice Models
-STT_MODEL = "flux-general-en"
-LLM_MODEL = "openai/gpt-oss-20b"
+STT_MODEL = "assemblyai-stt-3-7-realtime-agent"
+LLM_MODEL = "qwen/qwen3.8-27b"
+MOSS_MODEL = "moss/fastlane-1"
+MOSS_BASE_URL = "https://inference.moss.dev/v1"
 CARTESIA_MODEL = "sonic-3.6"
 CARTESIA_VOICE_ID = os.getenv("CARTESIA_VOICE_ID", "6c6e47ac-862e-45ed-9c18-4b5882baa605")
 GRADIUM_MODEL = "default"
